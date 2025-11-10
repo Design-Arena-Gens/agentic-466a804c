@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Oak Acorn Logo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo-container {
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            max-width: 600px;
+        }
+
+        .acorn-logo {
+            width: 300px;
+            height: 300px;
+            margin: 0 auto 30px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .customize-section {
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 2px solid #ecf0f1;
+        }
+
+        .color-options {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .color-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 3px solid white;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .color-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .color-btn.active {
+            border-color: #2c3e50;
+            border-width: 4px;
+        }
+
+        #familyName {
+            font-size: 1.2em;
+            padding: 12px 20px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            margin-top: 15px;
+            width: 100%;
+            max-width: 300px;
+            text-align: center;
+            font-family: 'Georgia', serif;
+        }
+
+        .input-label {
+            color: #555;
+            font-size: 1em;
+            margin-top: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <svg class="acorn-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="capGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+                </linearGradient>
+                <linearGradient id="nutGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#DEB887;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+                </linearGradient>
+                <pattern id="capPattern" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+                    <circle cx="4" cy="4" r="1.5" fill="#654321" opacity="0.3"/>
+                </pattern>
+            </defs>
+
+            <!-- Acorn Cap -->
+            <path id="acornCap" d="M 70 50 Q 70 30, 100 30 Q 130 30, 130 50 L 125 80 Q 120 85, 100 85 Q 80 85, 75 80 Z"
+                  fill="url(#capGradient)" stroke="#654321" stroke-width="2"/>
+            <rect x="70" y="45" width="60" height="35" fill="url(#capPattern)"/>
+
+            <!-- Cap texture lines -->
+            <path d="M 75 55 Q 100 53, 125 55" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M 76 62 Q 100 60, 124 62" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M 77 69 Q 100 67, 123 69" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M 78 76 Q 100 74, 122 76" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+
+            <!-- Acorn Nut Body -->
+            <ellipse id="acornNut" cx="100" cy="120" rx="35" ry="45"
+                     fill="url(#nutGradient)" stroke="#D2691E" stroke-width="2"/>
+
+            <!-- Nut highlights -->
+            <ellipse cx="90" cy="110" rx="8" ry="12" fill="white" opacity="0.3"/>
+            <ellipse cx="85" cy="125" rx="5" ry="8" fill="white" opacity="0.2"/>
+
+            <!-- Small stem/sprout -->
+            <path d="M 100 30 Q 95 20, 100 15 Q 102 18, 100 20"
+                  fill="#228B22" stroke="#1a6b1a" stroke-width="1.5"/>
+
+            <!-- Leaf -->
+            <path d="M 100 20 Q 110 18, 115 25 Q 110 28, 105 24"
+                  fill="#32CD32" stroke="#228B22" stroke-width="1"/>
+
+            <!-- Shadow/depth -->
+            <ellipse cx="100" cy="160" rx="30" ry="5" fill="black" opacity="0.1"/>
+        </svg>
+
+        <h1 id="logoTitle">FAMILY</h1>
+        <p class="tagline">Strong Roots, Lasting Legacy</p>
+
+        <button class="download-btn" onclick="downloadLogo('svg')">Download SVG</button>
+        <button class="download-btn" onclick="downloadLogo('png')">Download PNG</button>
+
+        <div class="customize-section">
+            <h3 style="color: #2c3e50; margin-bottom: 10px;">Customize Your Logo</h3>
+
+            <label class="input-label">Family Name:</label>
+            <input type="text" id="familyName" placeholder="Enter family name" value="FAMILY" maxlength="20">
+
+            <label class="input-label" style="display: block; margin-top: 25px; margin-bottom: 10px;">Acorn Color Theme:</label>
+            <div class="color-options">
+                <div class="color-btn active" style="background: linear-gradient(135deg, #8B4513, #D2691E);"
+                     onclick="changeColors('#8B4513', '#654321', '#DEB887', '#D2691E', this)"></div>
+                <div class="color-btn" style="background: linear-gradient(135deg, #556B2F, #9ACD32);"
+                     onclick="changeColors('#556B2F', '#3d4d22', '#9ACD32', '#6B8E23', this)"></div>
+                <div class="color-btn" style="background: linear-gradient(135deg, #8B7355, #D2B48C);"
+                     onclick="changeColors('#8B7355', '#6b5943', '#D2B48C', '#BC9F77', this)"></div>
+                <div class="color-btn" style="background: linear-gradient(135deg, #2F4F4F, #708090);"
+                     onclick="changeColors('#2F4F4F', '#1f3333', '#708090', '#536878', this)"></div>
+                <div class="color-btn" style="background: linear-gradient(135deg, #8B4789, #BA55D3);"
+                     onclick="changeColors('#8B4789', '#6b3567', '#BA55D3', '#9932CC', this)"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Update title when input changes
+        document.getElementById('familyName').addEventListener('input', function(e) {
+            document.getElementById('logoTitle').textContent = e.target.value.toUpperCase() || 'FAMILY';
+        });
+
+        function changeColors(cap1, cap2, nut1, nut2, element) {
+            // Remove active class from all buttons
+            document.querySelectorAll('.color-btn').forEach(btn => btn.classList.remove('active'));
+            element.classList.add('active');
+
+            // Update gradients
+            const capGradient = document.querySelector('#capGradient');
+            capGradient.children[0].setAttribute('style', `stop-color:${cap1};stop-opacity:1`);
+            capGradient.children[1].setAttribute('style', `stop-color:${cap2};stop-opacity:1`);
+
+            const nutGradient = document.querySelector('#nutGradient');
+            nutGradient.children[0].setAttribute('style', `stop-color:${nut1};stop-opacity:1`);
+            nutGradient.children[1].setAttribute('style', `stop-color:${nut2};stop-opacity:1`);
+
+            // Update strokes
+            document.querySelector('#acornCap').setAttribute('stroke', cap2);
+            document.querySelector('#acornNut').setAttribute('stroke', nut2);
+            document.querySelectorAll('path[stroke="' + '#654321' + '"]').forEach(path => {
+                if (path.getAttribute('d').includes('55') || path.getAttribute('d').includes('62') ||
+                    path.getAttribute('d').includes('69') || path.getAttribute('d').includes('76')) {
+                    path.setAttribute('stroke', cap2);
+                }
+            });
+        }
+
+        function downloadLogo(format) {
+            const svg = document.querySelector('.acorn-logo');
+            const familyName = document.getElementById('familyName').value.toUpperCase() || 'FAMILY';
+
+            if (format === 'svg') {
+                // Clone SVG and add title
+                const svgClone = svg.cloneNode(true);
+                const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                text.setAttribute('x', '100');
+                text.setAttribute('y', '190');
+                text.setAttribute('text-anchor', 'middle');
+                text.setAttribute('font-family', 'Georgia, serif');
+                text.setAttribute('font-size', '24');
+                text.setAttribute('font-weight', 'bold');
+                text.setAttribute('fill', '#2c3e50');
+                text.textContent = familyName;
+                svgClone.appendChild(text);
+
+                const svgData = new XMLSerializer().serializeToString(svgClone);
+                const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+                const url = URL.createObjectURL(svgBlob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = `${familyName.toLowerCase()}-acorn-logo.svg`;
+                link.click();
+                URL.revokeObjectURL(url);
+            } else if (format === 'png') {
+                // Create canvas for PNG
+                const canvas = document.createElement('canvas');
+                canvas.width = 800;
+                canvas.height = 800;
+                const ctx = canvas.getContext('2d');
+
+                // White background
+                ctx.fillStyle = 'white';
+                ctx.fillRect(0, 0, 800, 800);
+
+                const svgClone = svg.cloneNode(true);
+                const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                text.setAttribute('x', '100');
+                text.setAttribute('y', '190');
+                text.setAttribute('text-anchor', 'middle');
+                text.setAttribute('font-family', 'Georgia, serif');
+                text.setAttribute('font-size', '24');
+                text.setAttribute('font-weight', 'bold');
+                text.setAttribute('fill', '#2c3e50');
+                text.textContent = familyName;
+                svgClone.appendChild(text);
+
+                const svgData = new XMLSerializer().serializeToString(svgClone);
+                const img = new Image();
+                const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+                const url = URL.createObjectURL(svgBlob);
+
+                img.onload = function() {
+                    ctx.drawImage(img, 0, 0, 800, 800);
+                    canvas.toBlob(function(blob) {
+                        const pngUrl = URL.createObjectURL(blob);
+                        const link = document.createElement('a');
+                        link.href = pngUrl;
+                        link.download = `${familyName.toLowerCase()}-acorn-logo.png`;
+                        link.click();
+                        URL.revokeObjectURL(url);
+                        URL.revokeObjectURL(pngUrl);
+                    });
+                };
+                img.src = url;
+            }
+        }
+    </script>
+</body>
+</html>
